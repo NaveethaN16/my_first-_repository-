@@ -1,0 +1,4 @@
+# My First Python Program
+print("Hello, I am Naveetha!")
+print("B.E ECE Student")
+print("Learning GitHub")
